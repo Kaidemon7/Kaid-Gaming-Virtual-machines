@@ -10,9 +10,9 @@ Images come from the v86 image hosts (`i.copy.sh`, `cdn.jsdelivr.net/gh/copy/ima
 
 The collection is published as a GitHub Release, split into 1.8 GiB volumes:
 
-- Release tag: `v86-web-images-v1`
-- Parts: `v86-all-os-images.7z.001` … `v86-all-os-images.7z.0NN`
-- Sizes: ~27.92 GiB total, 120,550 files
+- Release: https://github.com/Kaidemon7/Kaid-Gaming-Virtual-machines/releases/tag/v86-web-images-v1
+- Parts: `v86-all-os-images.7z.001` … `.016` (16 volumes, 1.758 GiB each; last 1.551 GiB)
+- Size: ~27.92 GiB total, 120,550 files
 
 ## Reassemble
 
