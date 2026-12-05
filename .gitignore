@@ -1,0 +1,9 @@
+# Large image binaries are published as Release assets, never committed to git.
+*.7z
+*.7z.*
+*.zip
+*.iso
+*.img
+*.bin
+*.zst
+*.sfs
