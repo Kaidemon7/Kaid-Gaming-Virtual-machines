@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T01:27:57.325Z",
+  "generated": "2026-12-06T01:36:18.779Z",
   "source": {
     "list": "Kaid Gaming-BlueVersion.html :: baseCatalog",
     "profiles": "C:\\Users\\dulak\\AppData\\Local\\Temp\\opencode\\v86_all.js",
@@ -49,7 +49,7 @@
           "network": "virtio"
         }
       },
-      "size": 0
+      "size": 15493096
     },
     {
       "id": "copy/skiffos",

@@ -287,7 +287,7 @@ for (const base of baseCatalog) {
   if (boot && boot.filesystem) item.family = item.family || "Other";
   if (boot) {
     const sizes = Object.values(boot.disks).map((d) => d.size).filter(Boolean);
-    item.size = sizes.length ? Math.max(...sizes) : 0;
+    item.size = sizes.length ? Math.max(...sizes) : boot.initial_state ? boot.initial_state.size : 0;
   } else {
     item.size = Number(base.size) || 0;
   }
