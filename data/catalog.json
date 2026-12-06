@@ -1,0 +1,3487 @@
+{
+  "generated": "2026-12-06T01:27:57.325Z",
+  "source": {
+    "list": "Kaid Gaming-BlueVersion.html :: baseCatalog",
+    "profiles": "C:\\Users\\dulak\\AppData\\Local\\Temp\\opencode\\v86_all.js",
+    "release": "Kaidemon7/Kaid-Gaming-Virtual-machines @ v86-web-images-v1"
+  },
+  "count": 128,
+  "stats": {
+    "total": 128,
+    "byKind": {
+      "filesystem": 1,
+      "cdrom": 34,
+      "disk": 49,
+      "floppy": 39,
+      "kernel": 3,
+      "multiboot": 2
+    },
+    "partial": 1,
+    "withState": 12,
+    "withFilesystem": 1,
+    "profileHits": 124
+  },
+  "items": [
+    {
+      "id": "archlinux",
+      "name": "Arch Linux",
+      "family": "Linux / Unix",
+      "desc": "A complete Arch Linux snapshot restored from a saved v86 state.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 512,
+      "profile": "archlinux",
+      "image": {
+        "kind": "filesystem",
+        "source": "profile",
+        "boot": {
+          "disks": {},
+          "initial_state": {
+            "url": "/images/arch_state-v3.bin.zst",
+            "size": 15493096
+          },
+          "filesystem": {
+            "baseurl": "/images/arch/"
+          },
+          "memory": 512,
+          "vga_memory": 8,
+          "boot_order": 291,
+          "network": "virtio"
+        }
+      },
+      "size": 0
+    },
+    {
+      "id": "copy/skiffos",
+      "name": "SkiffOS",
+      "family": "Linux / Unix",
+      "desc": "SkiffOS is a minimal Linux for container workloads.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "copy/skiffos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/skiffos/.iso",
+              "size": 124672000,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 119
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "size": 124672000
+    },
+    {
+      "id": "serenity",
+      "name": "SerenityOS",
+      "family": "Hobby OS",
+      "desc": "SerenityOS is a from-scratch Unix-like desktop with a modern GUI.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "serenity",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/serenity-v3/.img.zst",
+              "size": 734003200,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 700
+            }
+          },
+          "initial_state": {
+            "url": "/images/serenity_state-v4.bin.zst",
+            "size": 16976436
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://serenityos.org/",
+      "size": 734003200
+    },
+    {
+      "id": "redox",
+      "name": "Redox",
+      "family": "Hobby OS",
+      "desc": "Redox is a Unix-like OS written in Rust, with a graphical desktop.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 1024,
+      "profile": "redox",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/redox_demo_i686_2024-09-07_1225_harddrive/.img",
+              "size": 671088640,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 640
+            }
+          },
+          "initial_state": {
+            "url": "/images/redox_state-v2.bin.zst",
+            "size": 16532086
+          },
+          "memory": 1024,
+          "acpi": true,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://www.redox-os.org/",
+      "size": 671088640
+    },
+    {
+      "id": "helenos",
+      "name": "HelenOS",
+      "family": "Linux / Unix",
+      "desc": "HelenOS is a portable multiserver OS with a graphical desktop.",
+      "color": "#0277bd",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "helenos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/HelenOS-0.14.1-ia32.iso",
+              "size": 25792512
+            }
+          },
+          "memory": 256,
+          "boot_order": 291
+        }
+      },
+      "homepage": "http://www.helenos.org/",
+      "size": 25792512
+    },
+    {
+      "id": "fiwix",
+      "name": "FiwixOS",
+      "family": "Hobby OS",
+      "desc": "Run FiwixOS in a virtual PC inside your browser.",
+      "color": "#5e35b1",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "fiwix",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/FiwixOS-3.4-i386/.img",
+              "size": 1073741824,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 1024
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://www.fiwix.org/",
+      "size": 1073741824
+    },
+    {
+      "id": "haiku",
+      "name": "Haiku",
+      "family": "Hobby OS",
+      "desc": "Haiku is an open-source reimplementation of BeOS.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "haiku",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/haiku-v5/.img",
+              "size": 1342177280,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 1280
+            }
+          },
+          "initial_state": {
+            "url": "/images/haiku_state-v5.bin.zst",
+            "size": 38222303
+          },
+          "memory": 512,
+          "acpi": true,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://www.haiku-os.org/",
+      "size": 1342177280
+    },
+    {
+      "id": "beos",
+      "name": "BeOS 5",
+      "family": "Hobby OS",
+      "desc": "BeOS 5, the classic media-centric desktop OS.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "beos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/beos5/.img",
+              "size": 536870912,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 512
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "size": 536870912
+    },
+    {
+      "id": "msdos",
+      "name": "MS-DOS 6.22",
+      "family": "DOS",
+      "desc": "Microsoft DOS with classic games and development tools.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "msdos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/msdos622/.img",
+              "size": 67108864,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 256
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 67108864
+    },
+    {
+      "id": "msdos4",
+      "name": "MS-DOS 4",
+      "family": "DOS",
+      "desc": "Microsoft MS-DOS 4, an early 16-bit DOS release.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "msdos4",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/msdos4.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 1474560
+    },
+    {
+      "id": "drdos",
+      "name": "DR DOS 9.0",
+      "family": "DOS",
+      "desc": "DR DOS 9.0, a classic DOS-compatible operating system.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "drdos",
+      "image": {
+        "kind": "disk",
+        "source": "catalog",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/drdos9_boot16_en.img",
+              "size": 125829120
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://www.dr-dos.com/",
+      "size": 125829120
+    },
+    {
+      "id": "freedos",
+      "name": "FreeDOS",
+      "family": "DOS",
+      "desc": "The open-source DOS with games, Vim, NASM, debug.com and demos.",
+      "color": "#0277bd",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "freedos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/freedos722.img",
+              "size": 737280
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 737280
+    },
+    {
+      "id": "doof",
+      "name": "DOOF",
+      "family": "DOS",
+      "desc": "DOOF is a tiny DOS-like OS for the x86 PC.",
+      "color": "#1e88e5",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "doof",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/doof-1440.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/fragglet/squashware",
+      "size": 1474560
+    },
+    {
+      "id": "quantixos",
+      "name": "QuantixOS",
+      "family": "Hobby OS",
+      "desc": "QuantixOS is a small hobby operating system for x86.",
+      "color": "#00897b",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "quantixos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/quantixos.iso",
+              "size": 11784192
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/MrGilli/QuantixOS",
+      "size": 11784192
+    },
+    {
+      "id": "chip4504",
+      "name": "Chip4504",
+      "family": "Hobby OS",
+      "desc": "Chip4504 is a tiny 512-byte floppy operating system.",
+      "color": "#ef6c00",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "chip4504",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/chip4504.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/RelativisticMechanic/chip4504",
+      "size": 1474560
+    },
+    {
+      "id": "forthos",
+      "name": "ForthOS",
+      "family": "Boot sector",
+      "desc": "ForthOS is an operating system written in Forth.",
+      "color": "#43a047",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "forthos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/forthos20.img.zst",
+              "size": 95420416,
+              "decompress": "zstd"
+            }
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://sources.vsta.org/forthos/",
+      "size": 95420416
+    },
+    {
+      "id": "chimaeraos",
+      "name": "Chimaera OS",
+      "family": "Hobby OS",
+      "desc": "Chimaera OS is a compact hobby operating system.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "chimaeraos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/chimaeraos.img",
+              "size": 34120704
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://chimaeraos.org/",
+      "size": 34120704
+    },
+    {
+      "id": "freegem",
+      "name": "Freedos with FreeGEM",
+      "family": "DOS",
+      "desc": "FreeDOS bundled with the FreeGEM graphical desktop.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "freegem",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/freegem/.bin",
+              "size": 209715200,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 800
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 209715200
+    },
+    {
+      "id": "xcom",
+      "name": "Freedos with Xcom",
+      "family": "DOS",
+      "desc": "FreeDOS with the Xcom graphical interface.",
+      "color": "#ef6c00",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "xcom",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/xcom144.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://xcom.infora.hu/index.html",
+      "size": 1474560
+    },
+    {
+      "id": "psychdos",
+      "name": "PsychDOS",
+      "family": "DOS",
+      "desc": "PsychDOS is a small DOS-compatible hobby OS.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "psychdos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/psychdos/.img",
+              "size": 549453824,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 2096
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://psychoslinux.gitlab.io/DOS/INDEX.HTM",
+      "size": 549453824
+    },
+    {
+      "id": "86dos",
+      "name": "86-DOS",
+      "family": "DOS",
+      "desc": "86-DOS, the direct ancestor of MS-DOS.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "86dos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/pc86dos.img",
+              "size": 163840
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://www.os2museum.com/wp/pc-86-dos/",
+      "size": 163840
+    },
+    {
+      "id": "oberon",
+      "name": "Oberon",
+      "family": "Hobby OS",
+      "desc": "The Oberon System with its distinctive text-based UI.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "oberon",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/oberon.img",
+              "size": 25165824
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 25165824
+    },
+    {
+      "id": "gentleos16",
+      "name": "GentleOS/16",
+      "family": "Hobby OS",
+      "desc": "GentleOS/16 is a small 16-bit hobby operating system.",
+      "color": "#1e88e5",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "gentleos16",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/gentleos16-fd1440.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/luke8086/gentleos",
+      "size": 1474560
+    },
+    {
+      "id": "gentleos32",
+      "name": "GentleOS/32",
+      "family": "Hobby OS",
+      "desc": "GentleOS/32 is a small 32-bit hobby operating system.",
+      "color": "#d81b60",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "gentleos32",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/gentleos32-disk.img",
+              "size": 8388608
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://github.com/luke8086/gentleos32",
+      "size": 8388608
+    },
+    {
+      "id": "windows1",
+      "name": "Windows 1.01",
+      "family": "Windows",
+      "desc": "The first retail release of Windows, including Paint and Reversi.",
+      "color": "#1e88e5",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "windows1",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/windows101.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 1474560
+    },
+    {
+      "id": "windows2",
+      "name": "Windows 2.03",
+      "family": "Windows",
+      "desc": "Windows 2.03, an early overlapping-windows release.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "windows2",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windows2.img",
+              "size": 4177920
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 4177920
+    },
+    {
+      "id": "linux26",
+      "name": "Linux",
+      "family": "Linux / Unix",
+      "desc": "A small Linux 2.6 system with a shell and networking tools.",
+      "color": "#6d4c41",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "linux26",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/linux.iso",
+              "size": 6547456
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "size": 6547456
+    },
+    {
+      "id": "linux3",
+      "name": "Linux",
+      "family": "Linux / Unix",
+      "desc": "A small Linux 3 system with a shell and networking tools.",
+      "color": "#5e35b1",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "linux3",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/linux3.iso",
+              "size": 8638464
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "size": 8638464
+    },
+    {
+      "id": "linux4",
+      "name": "Linux",
+      "family": "Linux / Unix",
+      "desc": "A small Linux 4 system with a shell and networking tools.",
+      "color": "#d81b60",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "linux4",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/linux4.iso",
+              "size": 7731200
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "size": 7731200
+    },
+    {
+      "id": "buildroot",
+      "name": "Buildroot Linux",
+      "family": "Linux / Unix",
+      "desc": "Minimal Buildroot Linux with a shell, Lua, ping, curl and telnet.",
+      "color": "#0277bd",
+      "medium": "bzimage",
+      "memory": 64,
+      "profile": "buildroot",
+      "image": {
+        "kind": "kernel",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "bzimage": {
+              "url": "/images/buildroot-bzimage.bin",
+              "size": 5166352
+            }
+          },
+          "memory": 64,
+          "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+          "boot_order": 291
+        }
+      },
+      "size": 5166352
+    },
+    {
+      "id": "buildroot6",
+      "name": "Buildroot Linux 6.8",
+      "family": "Linux / Unix",
+      "desc": "Buildroot Linux with a modern 6.8 kernel.",
+      "color": "#d81b60",
+      "medium": "bzimage",
+      "memory": 64,
+      "profile": "buildroot6",
+      "image": {
+        "kind": "kernel",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "bzimage": {
+              "url": "/images/buildroot-bzimage68.bin",
+              "size": 10068480
+            }
+          },
+          "memory": 64,
+          "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+          "boot_order": 291
+        }
+      },
+      "size": 10068480
+    },
+    {
+      "id": "basiclinux",
+      "name": "BasicLinux",
+      "family": "Linux / Unix",
+      "desc": "BasicLinux is a tiny Linux distribution for old PCs.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "basiclinux",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/bl3-5.img",
+              "size": 104857600
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 104857600
+    },
+    {
+      "id": "xpud",
+      "name": "xPUD",
+      "family": "Linux / Unix",
+      "desc": "xPUD is a lightweight Linux desktop distribution.",
+      "color": "#ef6c00",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "xpud",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/xpud-0.9.2.iso",
+              "size": 67108864
+            }
+          },
+          "memory": 256,
+          "boot_order": 291
+        }
+      },
+      "size": 67108864
+    },
+    {
+      "id": "elks",
+      "name": "ELKS",
+      "family": "Linux / Unix",
+      "desc": "ELKS is a Linux-like OS for 16-bit Intel processors.",
+      "color": "#5e35b1",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "elks",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/elks-hd32-fat.img",
+              "size": 32514048
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://github.com/ghaerr/elks",
+      "size": 32514048
+    },
+    {
+      "id": "nodeos",
+      "name": "NodeOS",
+      "family": "Linux / Unix",
+      "desc": "NodeOS is a Linux distribution built around Node.js.",
+      "color": "#0277bd",
+      "medium": "bzimage",
+      "memory": 64,
+      "profile": "nodeos",
+      "image": {
+        "kind": "kernel",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "bzimage": {
+              "url": "/images/nodeos-kernel.bin",
+              "size": 14452000
+            }
+          },
+          "memory": 64,
+          "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+          "boot_order": 291
+        }
+      },
+      "size": 14452000
+    },
+    {
+      "id": "dsl",
+      "name": "Damn Small Linux",
+      "family": "Linux / Unix",
+      "desc": "Damn Small Linux, a graphical Linux desktop in a tiny ISO.",
+      "color": "#00838f",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "dsl",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/dsl-4.11.rc2.iso",
+              "size": 52824064
+            }
+          },
+          "memory": 256,
+          "boot_order": 291
+        }
+      },
+      "homepage": "http://www.damnsmalllinux.org/",
+      "size": 52824064
+    },
+    {
+      "id": "xwoaf",
+      "name": "xwoaf",
+      "family": "Linux / Unix",
+      "desc": "xwoaf is a small Puppy Linux-derived desktop.",
+      "color": "#ef6c00",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "xwoaf",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/xwoaf_rebuild4.iso",
+              "size": 2205696
+            }
+          },
+          "memory": 256,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://pupngo.dk/xwinflpy/xwoaf_rebuild.html",
+      "size": 2205696
+    },
+    {
+      "id": "minix",
+      "name": "Minix",
+      "family": "Linux / Unix",
+      "desc": "Minix 3, the microkernel OS that inspired Linux.",
+      "color": "#ef6c00",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "minix",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/minix-3.3.0/.iso",
+              "size": 605581312,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 578
+            }
+          },
+          "memory": 256,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://www.minix3.org/",
+      "size": 605581312
+    },
+    {
+      "id": "unix-v7",
+      "name": "Unix V7",
+      "family": "Linux / Unix",
+      "desc": "Unix Version 7, the historic AT&T Unix release.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "unix-v7",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/unix-v7x86-0.8a/.img",
+              "size": 152764416,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 583
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 152764416
+    },
+    {
+      "id": "kolibrios",
+      "name": "KolibriOS",
+      "family": "Hobby OS",
+      "desc": "A fast, tiny graphical OS with a menu, editor, games and demos.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "kolibrios",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/kolibri.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://kolibrios.org/en/",
+      "size": 1474560
+    },
+    {
+      "id": "mu",
+      "name": "Mu",
+      "family": "Hobby OS",
+      "desc": "Mu is a small hobby operating system.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "mu",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/mu-shell.img",
+              "size": 10321920
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://github.com/akkartik/mu",
+      "size": 10321920
+    },
+    {
+      "id": "openbsd",
+      "name": "OpenBSD",
+      "family": "BSD",
+      "desc": "An OpenBSD boot disk. Follow the on-screen boot prompt.",
+      "color": "#ef6c00",
+      "medium": "floppy",
+      "memory": 256,
+      "profile": "openbsd",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/openbsd/.img",
+              "size": 1073741824,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 1024
+            }
+          },
+          "initial_state": {
+            "url": "/images/openbsd_state-v2.bin.zst",
+            "size": 11497312
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 1073741824
+    },
+    {
+      "id": "netbsd",
+      "name": "NetBSD",
+      "family": "BSD",
+      "desc": "NetBSD is a portable, clean BSD Unix.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "netbsd",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/netbsd/.img",
+              "size": 511000064,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 488
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 511000064
+    },
+    {
+      "id": "sortix",
+      "name": "Sortix",
+      "family": "BSD",
+      "desc": "Sortix is a self-hosting Unix-like hobby OS.",
+      "color": "#5e35b1",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "sortix",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/sortix-1.0-i686.iso",
+              "size": 71075840
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "size": 71075840
+    },
+    {
+      "id": "crazierl",
+      "name": "Crazierl",
+      "family": "Hobby OS",
+      "desc": "Crazierl is a small Erlang-based operating system.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 128,
+      "profile": "crazierl",
+      "image": {
+        "kind": "multiboot",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "multiboot": {
+              "url": "/images/crazierl-elf-2026.img",
+              "size": 919492
+            },
+            "initrd": {
+              "url": "/images/crazierl-initrd-2026.img",
+              "size": 20960021
+            }
+          },
+          "memory": 128,
+          "cmdline": "kernel /libexec/ld-elf32.so.1",
+          "acpi": true,
+          "boot_order": 291,
+          "network": "virtio"
+        }
+      },
+      "size": 20960021
+    },
+    {
+      "id": "solos",
+      "name": "Sol OS",
+      "family": "Hobby OS",
+      "desc": "Sol OS is a tiny 512-byte operating system.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "solos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/os8.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://oby.ro/os/",
+      "size": 1474560
+    },
+    {
+      "id": "bootchess",
+      "name": "BootChess",
+      "family": "Boot sector",
+      "desc": "BootChess is a complete chess engine in a 512-byte boot sector.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bootchess",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootchess.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://www.pouet.net/prod.php?which=64962",
+      "size": 1474560
+    },
+    {
+      "id": "bootbasic",
+      "name": "bootBASIC",
+      "family": "Boot sector",
+      "desc": "bootBASIC is a BASIC interpreter in a 512-byte boot sector.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bootbasic",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootbasic.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/bootBASIC",
+      "size": 512
+    },
+    {
+      "id": "bootlogo",
+      "name": "bootLogo",
+      "family": "Boot sector",
+      "desc": "bootLogo draws a graphical logo from a 512-byte boot sector.",
+      "color": "#00838f",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bootlogo",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootlogo.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/bootLogo",
+      "size": 512
+    },
+    {
+      "id": "pillman",
+      "name": "Pillman",
+      "family": "Boot sector",
+      "desc": "Pillman is a tiny 512-byte bootable game.",
+      "color": "#5e35b1",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "pillman",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/pillman.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/Pillman",
+      "size": 512
+    },
+    {
+      "id": "invaders",
+      "name": "Invaders",
+      "family": "Boot sector",
+      "desc": "Space Invaders in a 512-byte boot sector.",
+      "color": "#1e88e5",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "invaders",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/invaders.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/Invaders",
+      "size": 512
+    },
+    {
+      "id": "bootos",
+      "name": "bootOS",
+      "family": "Hobby OS",
+      "desc": "bootOS is a small bootable OS collection.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bootos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootos-all.img",
+              "size": 368640
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/bootOS",
+      "size": 368640
+    },
+    {
+      "id": "sectorlisp",
+      "name": "SectorLISP",
+      "family": "Boot sector",
+      "desc": "SectorLISP is a Lisp interpreter in the 512-byte boot sector.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "sectorlisp",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/sectorlisp-friendly.bin",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://justine.lol/sectorlisp2/",
+      "size": 512
+    },
+    {
+      "id": "sectorforth",
+      "name": "sectorforth",
+      "family": "Boot sector",
+      "desc": "sectorforth is a Forth interpreter in a 512-byte boot sector.",
+      "color": "#ef6c00",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "sectorforth",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/sectorforth.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/cesarblum/sectorforth",
+      "size": 512
+    },
+    {
+      "id": "floppybird",
+      "name": "Floppy Bird",
+      "family": "Boot sector",
+      "desc": "Floppy Bird is a Flappy Bird clone in a boot sector.",
+      "color": "#f4511e",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "floppybird",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/floppybird.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://mihail.co/floppybird",
+      "size": 1474560
+    },
+    {
+      "id": "stillalive",
+      "name": "Still Alive",
+      "family": "Boot sector",
+      "desc": "Still Alive is a tiny bootable demo.",
+      "color": "#5e35b1",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "stillalive",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/stillalive-os.img",
+              "size": 368640
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/maniekx86/stillalive-os",
+      "size": 368640
+    },
+    {
+      "id": "hello-v86",
+      "name": "Hello v86",
+      "family": "Boot sector",
+      "desc": "Hello v86 is a minimal bootable hello-world.",
+      "color": "#00838f",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "hello-v86",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/hello-v86.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 512
+    },
+    {
+      "id": "tetros",
+      "name": "TetrOS",
+      "family": "Boot sector",
+      "desc": "TetrOS is a Tetris clone that fits in a boot sector.",
+      "color": "#00838f",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "tetros",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/tetros.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/daniel-e/tetros",
+      "size": 512
+    },
+    {
+      "id": "dino",
+      "name": "dino",
+      "family": "Boot sector",
+      "desc": "dino is a Chrome dinosaur game clone for the boot sector.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "dino",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootdino.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/franeklubi/dino",
+      "size": 512
+    },
+    {
+      "id": "bootrogue",
+      "name": "bootRogue",
+      "family": "Boot sector",
+      "desc": "bootRogue is a Rogue-like game in a boot sector.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bootrogue",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bootrogue.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/nanochess/bootRogue",
+      "size": 512
+    },
+    {
+      "id": "duskos",
+      "name": "Dusk OS",
+      "family": "Hobby OS",
+      "desc": "Dusk OS is a Forth-based operating system.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "duskos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/duskos.img",
+              "size": 8388608
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://duskos.org/",
+      "size": 8388608
+    },
+    {
+      "id": "windows2000",
+      "name": "Windows 2000",
+      "family": "Windows",
+      "desc": "Windows 2000 Professional, the classic NT desktop.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "windows2000",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windows2k-v2/.img",
+              "size": 2147483648,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 8192
+            }
+          },
+          "initial_state": {
+            "url": "/images/windows2k_state-v4.bin.zst",
+            "size": 29621987
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "size": 2147483648
+    },
+    {
+      "id": "windows-me",
+      "name": "Windows ME",
+      "family": "Windows",
+      "desc": "Windows Millennium Edition, the last DOS-based Windows.",
+      "color": "#1e88e5",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "windows-me",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windowsme-v3/.img",
+              "size": 1073741824,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 4096
+            }
+          },
+          "initial_state": {
+            "url": "/images/windows-me_state-v3.bin.zst",
+            "size": 28999225
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 1073741824
+    },
+    {
+      "id": "windowsnt4",
+      "name": "Windows NT 4.0",
+      "family": "Windows",
+      "desc": "Windows NT 4.0 Workstation.",
+      "color": "#43a047",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "windowsnt4",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/winnt4_noacpi/.img",
+              "size": 523837440,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 1999
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "size": 523837440
+    },
+    {
+      "id": "windowsnt35",
+      "name": "Windows NT 3.51",
+      "family": "Windows",
+      "desc": "Windows NT 3.51 Workstation.",
+      "color": "#5e35b1",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "windowsnt35",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windowsnt351-v2/.img",
+              "size": 163577856,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 624
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 163577856
+    },
+    {
+      "id": "windowsnt3",
+      "name": "Windows NT 3.1",
+      "family": "Windows",
+      "desc": "Windows NT 3.1, the first NT release.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "windowsnt3",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/winnt31/.img",
+              "size": 91226112,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 348
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 91226112
+    },
+    {
+      "id": "windows98",
+      "name": "Windows 98",
+      "family": "Windows",
+      "desc": "Windows 98, the classic DOS-based desktop.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "windows98",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windows98/.img",
+              "size": 314572800,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 1200
+            }
+          },
+          "initial_state": {
+            "url": "/images/windows98_state-v2.bin.zst",
+            "size": 13434587
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "size": 314572800
+    },
+    {
+      "id": "windows95",
+      "name": "Windows 95",
+      "family": "Windows",
+      "desc": "Windows 95, the desktop that popularised the Start menu.",
+      "color": "#00838f",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "windows95",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windows95-v3/.img",
+              "size": 471859200,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 1800
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 471859200
+    },
+    {
+      "id": "windows30",
+      "name": "Windows 3.0",
+      "family": "Windows",
+      "desc": "Windows 3.0, the first widely successful Windows.",
+      "color": "#d81b60",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "windows30",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/windows30.img",
+              "size": 25165824
+            }
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "size": 25165824
+    },
+    {
+      "id": "windows31",
+      "name": "Windows 3.1",
+      "family": "Windows",
+      "desc": "Windows 3.1 with Program Manager and File Manager.",
+      "color": "#00838f",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "windows31",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/win31.img",
+              "size": 34463744
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 34463744
+    },
+    {
+      "id": "tilck",
+      "name": "Tilck",
+      "family": "Linux / Unix",
+      "desc": "Tilck is a small Linux-compatible kernel project.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "tilck",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/tilck.img",
+              "size": 37748736
+            }
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://github.com/vvaltchev/tilck",
+      "size": 37748736
+    },
+    {
+      "id": "littlekernel",
+      "name": "Little Kernel",
+      "family": "Hobby OS",
+      "desc": "Little Kernel is a tiny embedded kernel.",
+      "color": "#5e35b1",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "littlekernel",
+      "image": {
+        "kind": "multiboot",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "multiboot": {
+              "url": "/images/littlekernel-multiboot.img",
+              "size": 969580
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/littlekernel/lk",
+      "size": 969580
+    },
+    {
+      "id": "sanos",
+      "name": "Sanos",
+      "family": "Linux / Unix",
+      "desc": "Sanos is a small Unix-like OS for x86.",
+      "color": "#0277bd",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "sanos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/sanos-flp.img",
+              "size": 1474560
+            }
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://www.jbox.dk/sanos/",
+      "size": 1474560
+    },
+    {
+      "id": "386bsd",
+      "name": "386BSD",
+      "family": "BSD",
+      "desc": "386BSD, the ancestor of FreeBSD and NetBSD.",
+      "color": "#1e88e5",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "386bsd",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/386bsd/.img",
+              "size": 536870912,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://en.wikipedia.org/wiki/386BSD",
+      "size": 536870912
+    },
+    {
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "family": "BSD",
+      "desc": "FreeBSD with a full Unix userland.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "freebsd",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/freebsd/.img",
+              "size": 2147483648,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 2048
+            }
+          },
+          "initial_state": {
+            "url": "/images/freebsd_state-v2.bin.zst",
+            "size": 16600573
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "size": 2147483648
+    },
+    {
+      "id": "reactos",
+      "name": "ReactOS",
+      "family": "Hobby OS",
+      "desc": "ReactOS is an open-source Windows-compatible OS.",
+      "color": "#ef6c00",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "reactos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/reactos-v3/.img",
+              "size": 734003200,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 700
+            }
+          },
+          "initial_state": {
+            "url": "/images/reactos_state-v3.bin.zst",
+            "size": 18317954
+          },
+          "memory": 512,
+          "acpi": true,
+          "boot_order": 786,
+          "network": "virtio"
+        }
+      },
+      "homepage": "https://reactos.org/",
+      "size": 734003200
+    },
+    {
+      "id": "skift",
+      "name": "Skift",
+      "family": "Hobby OS",
+      "desc": "Skift is a small operating system written in C.",
+      "color": "#f4511e",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "skift",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/skift-20200910.iso",
+              "size": 64452608
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://skiftos.org/",
+      "size": 64452608
+    },
+    {
+      "id": "snowdrop",
+      "name": "Snowdrop",
+      "family": "Hobby OS",
+      "desc": "Snowdrop is a tiny 512-byte operating system.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "snowdrop",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/snowdrop.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://www.sebastianmihai.com/snowdrop/",
+      "size": 1474560
+    },
+    {
+      "id": "cpm386",
+      "name": "CP/M-386",
+      "family": "DOS",
+      "desc": "CP/M-386, the 32-bit successor to CP/M.",
+      "color": "#5e35b1",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "cpm386",
+      "image": {
+        "kind": "floppy",
+        "source": "catalog",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/cpm386.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/johnsonjh/cpm386",
+      "size": 1474560
+    },
+    {
+      "id": "openwrt",
+      "name": "OpenWrt",
+      "family": "Linux / Unix",
+      "desc": "OpenWrt, a Linux distribution for embedded routers.",
+      "color": "#f4511e",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "openwrt",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/openwrt-18.06.1-x86-legacy-combined-squashfs.img",
+              "size": 19846474
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "size": 19846474
+    },
+    {
+      "id": "qnx",
+      "name": "QNX 4.05",
+      "family": "Hobby OS",
+      "desc": "QNX 4.05, the classic real-time microkernel OS.",
+      "color": "#00838f",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "qnx",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/qnx-demo-network-4.05.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 1474560
+    },
+    {
+      "id": "qnx6",
+      "name": "QNX 6.2.1",
+      "family": "Hobby OS",
+      "desc": "QNX 6.2.1 with the Photon microGUI.",
+      "color": "#43a047",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "qnx6",
+      "image": {
+        "kind": "disk",
+        "source": "catalog",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/qnx6-hd/.img",
+              "size": 1073741824,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 1024
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://en.wikipedia.org/wiki/QNX",
+      "size": 1073741824
+    },
+    {
+      "id": "9front",
+      "name": "9front",
+      "family": "Linux / Unix",
+      "desc": "9front is a fork of Plan 9 from Bell Labs.",
+      "color": "#00897b",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "9front",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/9front-10931.386/.iso",
+              "size": 489453568,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 467
+            }
+          },
+          "initial_state": {
+            "url": "/images/9front_state-v3.bin.zst",
+            "size": 5489508
+          },
+          "memory": 128,
+          "acpi": true,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://9front.org/",
+      "size": 489453568
+    },
+    {
+      "id": "9legacy",
+      "name": "9legacy",
+      "family": "Linux / Unix",
+      "desc": "9legacy is a maintained Plan 9 distribution.",
+      "color": "#1e88e5",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "9legacy",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/9legacy.img",
+              "size": 16000000
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://www.9legacy.org/",
+      "size": 16000000
+    },
+    {
+      "id": "plan9",
+      "name": "Plan 9",
+      "family": "Linux / Unix",
+      "desc": "Plan 9 from Bell Labs, the distributed Unix successor.",
+      "color": "#1e88e5",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "plan9",
+      "image": {
+        "kind": "disk",
+        "source": "catalog",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/plan9-4th-edition/.img",
+              "size": 2147483648,
+              "use_parts": true,
+              "fixed_chunk_size": 524288,
+              "chunks": 4096
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://9p.io/plan9/",
+      "size": 2147483648
+    },
+    {
+      "id": "mobius",
+      "name": "Mobius",
+      "family": "Hobby OS",
+      "desc": "Mobius is a small OS with a graphical shell.",
+      "color": "#f4511e",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "mobius",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/mobius-fd-release5.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 1474560
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "family": "Linux / Unix",
+      "desc": "Android-x86 1.6, the early Android desktop build.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "android",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/android-x86-1.6-r2/.iso",
+              "size": 54661120,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 53
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "size": 54661120
+    },
+    {
+      "id": "android4",
+      "name": "Android 4",
+      "family": "Linux / Unix",
+      "desc": "Android-x86 4.4, the classic Android desktop build.",
+      "color": "#f4511e",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "android4",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/android_x86_nonsse3_4.4r1_20140904/.iso",
+              "size": 247463936,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 236
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "size": 247463936
+    },
+    {
+      "id": "tinycore",
+      "name": "Tinycore",
+      "family": "Linux / Unix",
+      "desc": "Tiny Core Linux, a minimal graphical Linux desktop.",
+      "color": "#43a047",
+      "medium": "hda",
+      "memory": 256,
+      "profile": "tinycore",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/TinyCore-11.0.iso",
+              "size": 19922944
+            }
+          },
+          "memory": 256,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://www.tinycorelinux.net/",
+      "size": 19922944
+    },
+    {
+      "id": "slitaz",
+      "name": "SliTaz",
+      "family": "Linux / Unix",
+      "desc": "SliTaz is a lightweight graphical Linux distribution.",
+      "color": "#00838f",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "slitaz",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/slitaz-rolling-2024.iso",
+              "size": 56573952
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://slitaz.org/",
+      "size": 56573952
+    },
+    {
+      "id": "freenos",
+      "name": "FreeNOS",
+      "family": "Hobby OS",
+      "desc": "FreeNOS is a small Unix-like OS for learning.",
+      "color": "#0277bd",
+      "medium": "cdrom",
+      "memory": 256,
+      "profile": "freenos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/FreeNOS-1.0.3.iso",
+              "size": 11014144
+            }
+          },
+          "memory": 256,
+          "acpi": true,
+          "boot_order": 291
+        }
+      },
+      "homepage": "http://www.freenos.org/",
+      "size": 11014144
+    },
+    {
+      "id": "syllable",
+      "name": "Syllable",
+      "family": "Linux / Unix",
+      "desc": "Syllable Desktop is a lightweight desktop OS.",
+      "color": "#1e88e5",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "syllable",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/syllable-destop-0.6.7/.img",
+              "size": 524288000,
+              "use_parts": true,
+              "fixed_chunk_size": 524288,
+              "chunks": 1000
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://syllable.metaproject.frl/",
+      "size": 524288000
+    },
+    {
+      "id": "toaruos",
+      "name": "ToaruOS",
+      "family": "Linux / Unix",
+      "desc": "ToaruOS is a hobby Unix-like OS with a GUI.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "toaruos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/toaruos-1.6.1-core.iso",
+              "size": 67567616
+            }
+          },
+          "memory": 512,
+          "acpi": true,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://toaruos.org/",
+      "size": 67567616
+    },
+    {
+      "id": "nopeos",
+      "name": "Nope OS",
+      "family": "Hobby OS",
+      "desc": "Nope OS is a small hobby operating system.",
+      "color": "#00897b",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "nopeos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/nopeos-0.1.iso",
+              "size": 532480
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/d99kris/nopeos",
+      "size": 532480
+    },
+    {
+      "id": "soso",
+      "name": "Soso",
+      "family": "Hobby OS",
+      "desc": "Soso is a small hobby operating system.",
+      "color": "#d81b60",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "soso",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/soso.iso",
+              "size": 22546432
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/ozkl/soso",
+      "size": 22546432
+    },
+    {
+      "id": "pcmos",
+      "name": "PC-MOS/386",
+      "family": "DOS",
+      "desc": "PC-MOS/386 is a multi-user DOS-compatible OS.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "pcmos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/PCMOS386-9-user-patched.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/roelandjansen/pcmos386v501",
+      "size": 1474560
+    },
+    {
+      "id": "jx",
+      "name": "JX",
+      "family": "Hobby OS",
+      "desc": "JX is a Java-based microkernel operating system.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "jx",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/jx-demo.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://www4.cs.fau.de/Projects/JX/index.html",
+      "size": 1474560
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "family": "Hobby OS",
+      "desc": "House is a tiny graphical hobby OS.",
+      "color": "#0277bd",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "house",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/hOp-0.8.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://programatica.cs.pdx.edu/House/",
+      "size": 1474560
+    },
+    {
+      "id": "bleskos",
+      "name": "BleskOS",
+      "family": "Hobby OS",
+      "desc": "BleskOS is a small hobby operating system.",
+      "color": "#f4511e",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "bleskos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/bleskos_2024u32.iso",
+              "size": 1835008
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/VendelinSlezak/BleskOS",
+      "size": 1835008
+    },
+    {
+      "id": "boneos",
+      "name": "BoneOS",
+      "family": "Hobby OS",
+      "desc": "BoneOS is a small hobby operating system.",
+      "color": "#6d4c41",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "boneos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/BoneOS.iso",
+              "size": 11429888
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://amanuel.io/projects/BoneOS/",
+      "size": 11429888
+    },
+    {
+      "id": "mikeos",
+      "name": "MikeOS",
+      "family": "Hobby OS",
+      "desc": "MikeOS is a simple 16-bit hobby operating system.",
+      "color": "#0277bd",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "mikeos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/mikeos.iso",
+              "size": 3311616
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://mikeos.sourceforge.net/",
+      "size": 3311616
+    },
+    {
+      "id": "bluejay",
+      "name": "Blue Jay",
+      "family": "Hobby OS",
+      "desc": "Blue Jay is a tiny bootable OS.",
+      "color": "#0277bd",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "bluejay",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/bj050.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://archiveos.org/blue-jay/",
+      "size": 1474560
+    },
+    {
+      "id": "t3xforth",
+      "name": "T3XFORTH",
+      "family": "Boot sector",
+      "desc": "T3XFORTH is a Forth system for x86.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "t3xforth",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/t3xforth.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://t3x.org/t3xforth/",
+      "size": 1474560
+    },
+    {
+      "id": "nanoshell",
+      "name": "NanoShell",
+      "family": "Hobby OS",
+      "desc": "NanoShell is a small graphical hobby OS.",
+      "color": "#6d4c41",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "nanoshell",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/nanoshell.iso",
+              "size": 6785024
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/iProgramMC/NanoShellOS",
+      "size": 6785024
+    },
+    {
+      "id": "catk",
+      "name": "CatK",
+      "family": "Hobby OS",
+      "desc": "CatK is a small hobby kernel.",
+      "color": "#ef6c00",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "catk",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/catkernel.iso",
+              "size": 11968512
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://catk.neocities.org/",
+      "size": 11968512
+    },
+    {
+      "id": "mcp",
+      "name": "M/CP",
+      "family": "DOS",
+      "desc": "M/CP is a small CP/M-like operating system.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "mcp",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/mcp2.img",
+              "size": 512
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://github.com/ybuzoku/MCP",
+      "size": 512
+    },
+    {
+      "id": "ibm-exploring",
+      "name": "Exploring The IBM Personal Computer",
+      "family": "Hobby OS",
+      "desc": "Exploring The IBM Personal Computer, a classic demo disk.",
+      "color": "#00838f",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "ibm-exploring",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/ibm-exploring.img",
+              "size": 368640
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 368640
+    },
+    {
+      "id": "leetos",
+      "name": "lEEt/OS",
+      "family": "Hobby OS",
+      "desc": "lEEt/OS is a tiny assembly operating system.",
+      "color": "#d81b60",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "leetos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/leetos.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "http://sininenankka.dy.fi/leetos/index.php",
+      "size": 1474560
+    },
+    {
+      "id": "newos",
+      "name": "NewOS",
+      "family": "Hobby OS",
+      "desc": "NewOS is a small hobby operating system.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "newos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/newos-flp.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://newos.org/",
+      "size": 1474560
+    },
+    {
+      "id": "newos-notion",
+      "name": "NewOS Notion",
+      "family": "Hobby OS",
+      "desc": "NewOS Notion is a graphical NewOS build.",
+      "color": "#6d4c41",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "newos-notion",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/newos-notion.img",
+              "size": 4128768
+            }
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "homepage": "http://notion.muelln-kommune.net/newos.html",
+      "size": 4128768
+    },
+    {
+      "id": "aros-broadway",
+      "name": "AROS Broadway",
+      "family": "Hobby OS",
+      "desc": "AROS Broadway, an AmigaOS-compatible desktop.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "aros-broadway",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/broadway10/.iso",
+              "size": 742051840,
+              "use_parts": true,
+              "fixed_chunk_size": 524288,
+              "chunks": 1416
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://web.archive.org/web/20231109224346/http://www.aros-broadway.de/",
+      "size": 742051840
+    },
+    {
+      "id": "icaros",
+      "name": "Icaros Desktop",
+      "family": "Hobby OS",
+      "desc": "Icaros Desktop, an AmigaOS-compatible distribution.",
+      "color": "#5e35b1",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "icaros",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/icaros-pc-i386-2.3/.iso",
+              "size": 726511616,
+              "use_parts": true,
+              "fixed_chunk_size": 524288,
+              "chunks": 1386
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "homepage": "http://vmwaros.blogspot.com/",
+      "size": 726511616
+    },
+    {
+      "id": "tinyaros",
+      "name": "Tiny Aros",
+      "family": "Hobby OS",
+      "desc": "Tiny AROS, a small AmigaOS-compatible system.",
+      "color": "#ef6c00",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "tinyaros",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/tinyaros-pc-i386/.iso",
+              "size": 111175680,
+              "use_parts": true,
+              "fixed_chunk_size": 524288,
+              "chunks": 213
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://www.tinyaros.it/",
+      "size": 111175680
+    },
+    {
+      "id": "dancy",
+      "name": "Dancy",
+      "family": "Hobby OS",
+      "desc": "Dancy is a small hobby operating system.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "dancy",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/dancy.iso",
+              "size": 10485760
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://github.com/Tiihala/Dancy",
+      "size": 10485760
+    },
+    {
+      "id": "curios",
+      "name": "CuriOS",
+      "family": "Hobby OS",
+      "desc": "CuriOS is a small hobby operating system.",
+      "color": "#5e35b1",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "curios",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/curios.img",
+              "size": 83886080
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://github.com/h5n1xp/CuriOS",
+      "size": 83886080
+    },
+    {
+      "id": "os64",
+      "name": "OS64",
+      "family": "Hobby OS",
+      "desc": "OS64 is a small 64-bit hobby operating system.",
+      "color": "#d81b60",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "os64",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/os64boot.iso",
+              "size": 5580800
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://os64.blogspot.com/",
+      "size": 5580800
+    },
+    {
+      "id": "ipxe",
+      "name": "iPXE",
+      "family": "Hobby OS",
+      "desc": "iPXE is an open-source network boot firmware.",
+      "color": "#0277bd",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "ipxe",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/ipxe.iso",
+              "size": 4194304
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://ipxe.org/",
+      "size": 4194304
+    },
+    {
+      "id": "netboot.xyz",
+      "name": "netboot.xyz",
+      "family": "Hobby OS",
+      "desc": "netboot.xyz is a network boot menu.",
+      "color": "#00897b",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "netboot.xyz",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/netboot.xyz.iso",
+              "size": 2398208
+            }
+          },
+          "memory": 64,
+          "boot_order": 291,
+          "network": "virtio"
+        }
+      },
+      "homepage": "https://netboot.xyz/",
+      "size": 2398208
+    },
+    {
+      "id": "squeaknos",
+      "name": "SqueakNOS",
+      "family": "Hobby OS",
+      "desc": "SqueakNOS is a Smalltalk-based operating system.",
+      "color": "#6d4c41",
+      "medium": "cdrom",
+      "memory": 512,
+      "profile": "squeaknos",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/SqueakNOS.iso",
+              "size": 61171712
+            }
+          },
+          "memory": 512,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://squeaknos.blogspot.com/",
+      "size": 61171712
+    },
+    {
+      "id": "chokanji4",
+      "name": "Chokanji 4",
+      "family": "Hobby OS",
+      "desc": "Chokanji 4 is a Japanese-language hobby OS.",
+      "color": "#43a047",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "chokanji4",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/chokanji4/.img.zst",
+              "size": 10737418240,
+              "use_parts": true,
+              "fixed_chunk_size": 262144,
+              "chunks": 2500,
+              "partial": true
+            }
+          },
+          "memory": 512,
+          "boot_order": 786,
+          "partial": true
+        }
+      },
+      "homepage": "https://archive.org/details/brightv4000",
+      "size": 10737418240
+    },
+    {
+      "id": "archhurd",
+      "name": "Arch Hurd",
+      "family": "BSD",
+      "desc": "Arch Hurd is Arch Linux with the GNU Hurd kernel.",
+      "color": "#ef6c00",
+      "medium": "hda",
+      "memory": 512,
+      "profile": "archhurd",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/archhurd-2018.09.28/.img.zst",
+              "size": 4294967296,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 4096
+            }
+          },
+          "memory": 512,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://archhurd.org/",
+      "size": 4294967296
+    },
+    {
+      "id": "prettyos",
+      "name": "PrettyOS",
+      "family": "Hobby OS",
+      "desc": "PrettyOS is a small hobby operating system.",
+      "color": "#00897b",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "prettyos",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/prettyos.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "homepage": "https://www.prettyos.de/Image.html",
+      "size": 1474560
+    },
+    {
+      "id": "vanadium",
+      "name": "Vanadium OS",
+      "family": "Hobby OS",
+      "desc": "Vanadium OS is a small hobby operating system.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "vanadium",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/vanadiumos.iso",
+              "size": 8388608
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://www.durlej.net/software.html",
+      "size": 8388608
+    },
+    {
+      "id": "xenus",
+      "name": "XENUS",
+      "family": "Hobby OS",
+      "desc": "XENUS is a small hobby operating system.",
+      "color": "#00838f",
+      "medium": "hda",
+      "memory": 64,
+      "profile": "xenus",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/xenushdd.img",
+              "size": 52428800
+            }
+          },
+          "memory": 64,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://www.durlej.net/xenus/",
+      "size": 52428800
+    },
+    {
+      "id": "mojo",
+      "name": "Mojo OS",
+      "family": "Hobby OS",
+      "desc": "Mojo OS is a small hobby operating system.",
+      "color": "#43a047",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "mojo",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/mojo-0.2.2.iso",
+              "size": 4048896
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://archiveos.org/mojoos/",
+      "size": 4048896
+    },
+    {
+      "id": "bsdos",
+      "name": "BSD/OS",
+      "family": "DOS",
+      "desc": "BSD/OS 4.3, a commercial BSD Unix.",
+      "color": "#ef6c00",
+      "medium": "hda",
+      "memory": 128,
+      "profile": "bsdos",
+      "image": {
+        "kind": "disk",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "hda": {
+              "url": "/images/bsdos43/.img.zst",
+              "size": 1073741824,
+              "use_parts": true,
+              "fixed_chunk_size": 1048576,
+              "chunks": 1024
+            }
+          },
+          "initial_state": {
+            "url": "/images/bsdos43_state.bin",
+            "size": 69527436
+          },
+          "memory": 128,
+          "boot_order": 786
+        }
+      },
+      "homepage": "https://en.wikipedia.org/wiki/BSD/OS",
+      "size": 1073741824
+    },
+    {
+      "id": "asuro",
+      "name": "Asuro",
+      "family": "Hobby OS",
+      "desc": "Asuro is a small hobby operating system.",
+      "color": "#1e88e5",
+      "medium": "cdrom",
+      "memory": 64,
+      "profile": "asuro",
+      "image": {
+        "kind": "cdrom",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "cdrom": {
+              "url": "/images/asuro.iso",
+              "size": 5361664
+            }
+          },
+          "memory": 64,
+          "boot_order": 291
+        }
+      },
+      "homepage": "https://asuro.xyz/",
+      "size": 5361664
+    },
+    {
+      "id": "kolibri",
+      "name": "KolibriOS",
+      "family": "Hobby OS",
+      "desc": "A fast, tiny graphical OS with a menu, editor, games and demos.",
+      "color": "#6d4c41",
+      "medium": "floppy",
+      "memory": 64,
+      "profile": "kolibrios",
+      "image": {
+        "kind": "floppy",
+        "source": "profile",
+        "boot": {
+          "disks": {
+            "fda": {
+              "url": "/images/kolibri.img",
+              "size": 1474560
+            }
+          },
+          "memory": 64,
+          "boot_order": 801
+        }
+      },
+      "size": 1474560
+    }
+  ]
+}

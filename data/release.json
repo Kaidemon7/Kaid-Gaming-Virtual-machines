@@ -1,0 +1,76 @@
+{
+  "repo": "Kaidemon7/Kaid-Gaming-Virtual-machines",
+  "tag": "v86-web-images-v1",
+  "assetPrefix": "v86-all-os-images.7z.",
+  "volumes": [
+    {
+      "name": "v86-all-os-images.7z.001",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.002",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.003",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.004",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.005",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.006",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.007",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.008",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.009",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.010",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.011",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.012",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.013",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.014",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.015",
+      "size": 1887436800
+    },
+    {
+      "name": "v86-all-os-images.7z.016",
+      "size": 1665073272
+    }
+  ],
+  "totalBytes": 29976625272,
+  "dataStart": 32,
+  "archive": "7z",
+  "solid": false,
+  "method": "Copy"
+}

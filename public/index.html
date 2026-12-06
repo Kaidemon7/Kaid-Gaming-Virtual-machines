@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Boot classic and hobby operating systems in your browser with v86, streamed straight from the Kaid Gaming image archive."
+    />
+    <title>Kaid Gaming · v86 Web Machines</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-main">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">K</span>
+            <div>
+              <h1>Kaid Gaming <span>v86</span></h1>
+              <p>Boot 128 operating systems in your browser — streamed from the archive.</p>
+            </div>
+          </div>
+          <div class="hero-links">
+            <span class="status-pill" id="relay-status" title="Relay status">connecting…</span>
+            <a
+              class="ghost-button"
+              id="release-link"
+              href="https://github.com/Kaidemon7/Kaid-Gaming-Virtual-machines/releases/tag/v86-web-images-v1"
+              target="_blank"
+              rel="noreferrer noopener"
+              >Release ↗</a
+            >
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m16.5 16.5 4 4"></path>
+            </svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search systems, families, descriptions…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </label>
+          <div class="filters" id="family-filters" role="group" aria-label="Filter by family"></div>
+        </div>
+      </header>
+
+      <main>
+        <div class="list-head">
+          <p id="result-count">Loading catalog…</p>
+          <p class="hint">Click <strong>Boot</strong>. First boot streams only the blocks the VM asks for.</p>
+        </div>
+        <section id="catalog" class="grid" aria-live="polite"></section>
+        <p id="empty" class="empty" hidden>No systems match that search.</p>
+      </main>
+
+      <footer class="footer">
+        <p>
+          OS list and profiles come from the Kaid Gaming catalog. Images are relayed on demand from the
+          public GitHub Release; nothing is installed locally.
+        </p>
+        <p id="footer-stats"></p>
+      </footer>
+    </div>
+
+    <div id="vm-modal" class="vm-modal" hidden>
+      <div class="vm-shell" role="dialog" aria-modal="true" aria-labelledby="vm-title">
+        <header class="vm-head">
+          <div class="vm-id">
+            <div class="vm-avatar" id="vm-avatar">?</div>
+            <div>
+              <h2 id="vm-title">Virtual machine</h2>
+              <p id="vm-subtitle">Loading…</p>
+            </div>
+          </div>
+          <div class="vm-head-right">
+            <span class="vm-badge" id="vm-badge">Loading</span>
+            <button class="icon-button" id="vm-close" title="Stop and close" aria-label="Stop and close">
+              ✕
+            </button>
+          </div>
+        </header>
+
+        <div class="screen-wrap">
+          <div id="screen_container" class="v86-screen" tabindex="0">
+            <div class="v86-text"></div>
+            <canvas></canvas>
+          </div>
+          <div class="screen-overlay" id="screen-overlay">
+            <div class="spinner" aria-hidden="true"></div>
+            <p id="overlay-text">Starting the v86 engine…</p>
+          </div>
+        </div>
+
+        <div class="vm-status">
+          <div class="vm-status-text">
+            <span id="vm-status">Waiting for the emulator…</span>
+            <span class="vm-progress" id="vm-progress" hidden><span></span></span>
+          </div>
+          <span class="vm-hint" id="vm-hint">Click the screen to capture the keyboard.</span>
+        </div>
+
+        <div class="vm-toolbar">
+          <button class="tool" id="btn-pause" disabled>⏸ <span>Pause</span></button>
+          <button class="tool" id="btn-reset" disabled>↻ <span>Reset</span></button>
+          <button class="tool" id="btn-cad" disabled>⌨ <span>Ctrl+Alt+Del</span></button>
+          <button class="tool" id="btn-fullscreen" disabled>⛶ <span>Fullscreen</span></button>
+          <button class="tool danger" id="btn-stop" disabled>■ <span>Stop</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" hidden></div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

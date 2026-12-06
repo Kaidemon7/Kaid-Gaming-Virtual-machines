@@ -7,3 +7,13 @@
 *.bin
 *.zst
 *.sfs
+
+# The self-hosted v86 BIOS blobs are part of the UI.
+!public/v86/*.bin
+
+# Relay runtime cache and dependencies.
+data/cache/
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db

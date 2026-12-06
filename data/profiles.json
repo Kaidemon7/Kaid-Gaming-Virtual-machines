@@ -1,0 +1,1436 @@
+{
+  "generated": "2026-12-06T01:27:56.951Z",
+  "source": "C:\\Users\\dulak\\AppData\\Local\\Temp\\opencode\\v86_all.js",
+  "count": 137,
+  "profiles": {
+    "archlinux": {
+      "id": "archlinux",
+      "name": "Arch Linux",
+      "memory": 512,
+      "vga_memory": 8,
+      "network": "virtio",
+      "initial_state": "images/arch_state-v3.bin.zst",
+      "filesystem": {
+        "baseurl": "images/arch/"
+      }
+    },
+    "archlinux-boot": {
+      "id": "archlinux-boot",
+      "name": "Arch Linux",
+      "memory": 512,
+      "vga_memory": 8,
+      "cmdline": "rw apm=off vga=0x344 video=vesafb:ypan,vremap:8 root=host9p rootfstype=9p rootflags=trans=virtio,cache=loose mitigations=off audit=0 init_on_free=on tsc=reliable random.trust_cpu=on nowatchdog init=/usr/bin/init-openrc net.ifnames=0 biosdevname=0",
+      "network": "virtio",
+      "filesystem": {
+        "baseurl": "images/arch/",
+        "basefs": "images/fs.json"
+      }
+    },
+    "copy/skiffos": {
+      "id": "copy/skiffos",
+      "name": "SkiffOS",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/skiffos/.iso",
+        "size": 124672000,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "serenity": {
+      "id": "serenity",
+      "name": "SerenityOS",
+      "memory": 512,
+      "hda": {
+        "path": "images/serenity-v3/.img.zst",
+        "size": 734003200,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/serenity_state-v4.bin.zst",
+      "homepage": "https://serenityos.org/"
+    },
+    "serenity-boot": {
+      "id": "serenity-boot",
+      "name": "SerenityOS",
+      "memory": 512,
+      "hda": {
+        "path": "images/serenity-v3/.img.zst",
+        "size": 734003200,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://serenityos.org/"
+    },
+    "redox": {
+      "id": "redox",
+      "name": "Redox",
+      "memory": 1024,
+      "acpi": true,
+      "hda": {
+        "path": "images/redox_demo_i686_2024-09-07_1225_harddrive/.img",
+        "size": 671088640,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/redox_state-v2.bin.zst",
+      "homepage": "https://www.redox-os.org/"
+    },
+    "redox-boot": {
+      "id": "redox-boot",
+      "name": "Redox",
+      "memory": 1024,
+      "acpi": true,
+      "hda": {
+        "path": "images/redox_demo_i686_2024-09-07_1225_harddrive/.img",
+        "size": 671088640,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://www.redox-os.org/"
+    },
+    "helenos": {
+      "id": "helenos",
+      "name": "HelenOS",
+      "memory": 256,
+      "cdrom": {
+        "path": "images/HelenOS-0.14.1-ia32.iso",
+        "size": 25792512,
+        "async": false
+      },
+      "homepage": "http://www.helenos.org/"
+    },
+    "fiwix": {
+      "id": "fiwix",
+      "name": "FiwixOS",
+      "memory": 256,
+      "hda": {
+        "path": "images/FiwixOS-3.4-i386/.img",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://www.fiwix.org/"
+    },
+    "haiku": {
+      "id": "haiku",
+      "name": "Haiku",
+      "memory": 512,
+      "acpi": true,
+      "hda": {
+        "path": "images/haiku-v5/.img",
+        "size": 1342177280,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/haiku_state-v5.bin.zst",
+      "homepage": "https://www.haiku-os.org/"
+    },
+    "haiku-boot": {
+      "id": "haiku-boot",
+      "name": "Haiku",
+      "memory": 512,
+      "acpi": true,
+      "hda": {
+        "path": "images/haiku-v5/.img",
+        "size": 1342177280,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://www.haiku-os.org/"
+    },
+    "beos": {
+      "id": "beos",
+      "name": "BeOS 5",
+      "memory": 512,
+      "hda": {
+        "path": "images/beos5/.img",
+        "size": 536870912,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "msdos": {
+      "id": "msdos",
+      "name": "MS-DOS 6.22",
+      "hda": {
+        "path": "images/msdos622/.img",
+        "size": 67108864,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "msdos4": {
+      "id": "msdos4",
+      "name": "MS-DOS 4",
+      "fda": {
+        "path": "images/msdos4.img",
+        "size": 1474560
+      }
+    },
+    "freedos": {
+      "id": "freedos",
+      "name": "FreeDOS",
+      "fda": {
+        "path": "images/freedos722.img",
+        "size": 737280
+      }
+    },
+    "doof": {
+      "id": "doof",
+      "name": "DOOF",
+      "fda": {
+        "path": "images/doof-1440.img",
+        "size": 1474560
+      },
+      "homepage": "https://github.com/fragglet/squashware"
+    },
+    "quantixos": {
+      "id": "quantixos",
+      "name": "QuantixOS",
+      "cdrom": {
+        "path": "images/quantixos.iso",
+        "size": 11784192,
+        "async": false
+      },
+      "homepage": "https://github.com/MrGilli/QuantixOS"
+    },
+    "chip4504": {
+      "id": "chip4504",
+      "name": "Chip4504",
+      "fda": {
+        "path": "images/chip4504.img",
+        "size": 1474560
+      },
+      "homepage": "https://github.com/RelativisticMechanic/chip4504"
+    },
+    "forthos": {
+      "id": "forthos",
+      "name": "ForthOS",
+      "memory": 128,
+      "hda": {
+        "path": "images/forthos20.img.zst",
+        "size": 95420416,
+        "async": false
+      },
+      "homepage": "http://sources.vsta.org/forthos/"
+    },
+    "chimaeraos": {
+      "id": "chimaeraos",
+      "name": "Chimaera OS",
+      "hda": {
+        "path": "images/chimaeraos.img",
+        "size": 34120704,
+        "async": false
+      },
+      "homepage": "https://chimaeraos.org/"
+    },
+    "freegem": {
+      "id": "freegem",
+      "name": "Freedos with FreeGEM",
+      "hda": {
+        "path": "images/freegem/.bin",
+        "size": 209715200,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "xcom": {
+      "id": "xcom",
+      "name": "Freedos with Xcom",
+      "fda": {
+        "path": "images/xcom144.img",
+        "size": 1474560
+      },
+      "homepage": "http://xcom.infora.hu/index.html"
+    },
+    "psychdos": {
+      "id": "psychdos",
+      "name": "PsychDOS",
+      "hda": {
+        "path": "images/psychdos/.img",
+        "size": 549453824,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      },
+      "homepage": "https://psychoslinux.gitlab.io/DOS/INDEX.HTM"
+    },
+    "86dos": {
+      "id": "86dos",
+      "name": "86-DOS",
+      "fda": {
+        "path": "images/pc86dos.img",
+        "size": 163840
+      },
+      "homepage": "https://www.os2museum.com/wp/pc-86-dos/"
+    },
+    "oberon": {
+      "id": "oberon",
+      "name": "Oberon",
+      "hda": {
+        "path": "images/oberon.img",
+        "size": 25165824,
+        "async": false
+      }
+    },
+    "gentleos16": {
+      "id": "gentleos16",
+      "name": "GentleOS/16",
+      "fda": {
+        "path": "images/gentleos16-fd1440.img",
+        "size": 1474560
+      },
+      "homepage": "https://github.com/luke8086/gentleos"
+    },
+    "gentleos32": {
+      "id": "gentleos32",
+      "name": "GentleOS/32",
+      "hda": {
+        "path": "images/gentleos32-disk.img",
+        "size": 8388608,
+        "async": false
+      },
+      "homepage": "https://github.com/luke8086/gentleos32"
+    },
+    "windows1": {
+      "id": "windows1",
+      "name": "Windows 1.01",
+      "fda": {
+        "path": "images/windows101.img",
+        "size": 1474560
+      }
+    },
+    "windows2": {
+      "id": "windows2",
+      "name": "Windows 2.03",
+      "hda": {
+        "path": "images/windows2.img",
+        "size": 4177920,
+        "async": false
+      }
+    },
+    "linux26": {
+      "id": "linux26",
+      "name": "Linux",
+      "cdrom": {
+        "path": "images/linux.iso",
+        "size": 6547456,
+        "async": false
+      }
+    },
+    "linux3": {
+      "id": "linux3",
+      "name": "Linux",
+      "cdrom": {
+        "path": "images/linux3.iso",
+        "size": 8638464,
+        "async": false
+      }
+    },
+    "linux4": {
+      "id": "linux4",
+      "name": "Linux",
+      "cdrom": {
+        "path": "images/linux4.iso",
+        "size": 7731200,
+        "async": false
+      }
+    },
+    "buildroot": {
+      "id": "buildroot",
+      "name": "Buildroot Linux",
+      "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+      "bzimage": {
+        "path": "images/buildroot-bzimage.bin",
+        "size": 5166352,
+        "async": false
+      }
+    },
+    "buildroot6": {
+      "id": "buildroot6",
+      "name": "Buildroot Linux 6.8",
+      "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+      "bzimage": {
+        "path": "images/buildroot-bzimage68.bin",
+        "size": 10068480,
+        "async": false
+      }
+    },
+    "basiclinux": {
+      "id": "basiclinux",
+      "name": "BasicLinux",
+      "hda": {
+        "path": "images/bl3-5.img",
+        "size": 104857600,
+        "async": false
+      }
+    },
+    "xpud": {
+      "id": "xpud",
+      "name": "xPUD",
+      "memory": 256,
+      "cdrom": {
+        "path": "images/xpud-0.9.2.iso",
+        "size": 67108864,
+        "async": false
+      }
+    },
+    "elks": {
+      "id": "elks",
+      "name": "ELKS",
+      "hda": {
+        "path": "images/elks-hd32-fat.img",
+        "size": 32514048,
+        "async": false
+      },
+      "homepage": "https://github.com/ghaerr/elks"
+    },
+    "nodeos": {
+      "id": "nodeos",
+      "name": "NodeOS",
+      "cmdline": "tsc=reliable mitigations=off random.trust_cpu=on",
+      "bzimage": {
+        "path": "images/nodeos-kernel.bin",
+        "size": 14452000,
+        "async": false
+      }
+    },
+    "dsl": {
+      "id": "dsl",
+      "name": "Damn Small Linux",
+      "memory": 256,
+      "cdrom": {
+        "path": "images/dsl-4.11.rc2.iso",
+        "size": 52824064,
+        "async": false
+      },
+      "homepage": "http://www.damnsmalllinux.org/"
+    },
+    "xwoaf": {
+      "id": "xwoaf",
+      "name": "xwoaf",
+      "memory": 256,
+      "cdrom": {
+        "path": "images/xwoaf_rebuild4.iso",
+        "size": 2205696,
+        "async": false
+      },
+      "homepage": "https://pupngo.dk/xwinflpy/xwoaf_rebuild.html"
+    },
+    "minix": {
+      "id": "minix",
+      "name": "Minix",
+      "memory": 256,
+      "cdrom": {
+        "path": "images/minix-3.3.0/.iso",
+        "size": 605581312,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://www.minix3.org/"
+    },
+    "unix-v7": {
+      "id": "unix-v7",
+      "name": "Unix V7",
+      "hda": {
+        "path": "images/unix-v7x86-0.8a/.img",
+        "size": 152764416,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "kolibrios": {
+      "id": "kolibrios",
+      "name": "KolibriOS",
+      "fda": {
+        "path": "images/kolibri.img",
+        "size": 1474560
+      },
+      "homepage": "https://kolibrios.org/en/"
+    },
+    "kolibrios-fallback": {
+      "id": "kolibrios-fallback",
+      "name": "KolibriOS",
+      "fda": {
+        "path": "images/kolibri.img",
+        "size": 1474560
+      }
+    },
+    "mu": {
+      "id": "mu",
+      "name": "Mu",
+      "memory": 256,
+      "hda": {
+        "path": "images/mu-shell.img",
+        "size": 10321920,
+        "async": false
+      },
+      "homepage": "https://github.com/akkartik/mu"
+    },
+    "openbsd": {
+      "id": "openbsd",
+      "name": "OpenBSD",
+      "memory": 256,
+      "hda": {
+        "path": "images/openbsd/.img",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/openbsd_state-v2.bin.zst"
+    },
+    "sortix": {
+      "id": "sortix",
+      "name": "Sortix",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/sortix-1.0-i686.iso",
+        "size": 71075840,
+        "async": false
+      }
+    },
+    "openbsd-boot": {
+      "id": "openbsd-boot",
+      "name": "OpenBSD",
+      "memory": 256,
+      "hda": {
+        "path": "images/openbsd/.img",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "netbsd": {
+      "id": "netbsd",
+      "name": "NetBSD",
+      "memory": 256,
+      "hda": {
+        "path": "images/netbsd/.img",
+        "size": 511000064,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "crazierl": {
+      "id": "crazierl",
+      "name": "Crazierl",
+      "memory": 128,
+      "cmdline": "kernel /libexec/ld-elf32.so.1",
+      "acpi": true,
+      "network": "virtio",
+      "multiboot": {
+        "path": "images/crazierl-elf-2026.img",
+        "size": 919492,
+        "async": false
+      },
+      "initrd": {
+        "path": "images/crazierl-initrd-2026.img",
+        "size": 20960021,
+        "async": false
+      }
+    },
+    "solos": {
+      "id": "solos",
+      "name": "Sol OS",
+      "fda": {
+        "path": "images/os8.img",
+        "size": 1474560
+      },
+      "homepage": "http://oby.ro/os/"
+    },
+    "bootchess": {
+      "id": "bootchess",
+      "name": "BootChess",
+      "fda": {
+        "path": "images/bootchess.img",
+        "size": 1474560
+      },
+      "homepage": "http://www.pouet.net/prod.php?which=64962"
+    },
+    "bootbasic": {
+      "id": "bootbasic",
+      "name": "bootBASIC",
+      "fda": {
+        "path": "images/bootbasic.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/nanochess/bootBASIC"
+    },
+    "bootlogo": {
+      "id": "bootlogo",
+      "name": "bootLogo",
+      "fda": {
+        "path": "images/bootlogo.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/nanochess/bootLogo"
+    },
+    "pillman": {
+      "id": "pillman",
+      "name": "Pillman",
+      "fda": {
+        "path": "images/pillman.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/nanochess/Pillman"
+    },
+    "invaders": {
+      "id": "invaders",
+      "name": "Invaders",
+      "fda": {
+        "path": "images/invaders.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/nanochess/Invaders"
+    },
+    "bootos": {
+      "id": "bootos",
+      "name": "bootOS",
+      "fda": {
+        "path": "images/bootos-all.img",
+        "size": 368640
+      },
+      "homepage": "https://github.com/nanochess/bootOS"
+    },
+    "sectorlisp": {
+      "id": "sectorlisp",
+      "name": "SectorLISP",
+      "fda": {
+        "path": "images/sectorlisp-friendly.bin",
+        "size": 512
+      },
+      "homepage": "https://justine.lol/sectorlisp2/"
+    },
+    "sectorforth": {
+      "id": "sectorforth",
+      "name": "sectorforth",
+      "fda": {
+        "path": "images/sectorforth.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/cesarblum/sectorforth"
+    },
+    "floppybird": {
+      "id": "floppybird",
+      "name": "Floppy Bird",
+      "fda": {
+        "path": "images/floppybird.img",
+        "size": 1474560
+      },
+      "homepage": "http://mihail.co/floppybird"
+    },
+    "stillalive": {
+      "id": "stillalive",
+      "name": "Still Alive",
+      "fda": {
+        "path": "images/stillalive-os.img",
+        "size": 368640
+      },
+      "homepage": "https://github.com/maniekx86/stillalive-os"
+    },
+    "hello-v86": {
+      "id": "hello-v86",
+      "name": "Hello v86",
+      "fda": {
+        "path": "images/hello-v86.img",
+        "size": 512
+      }
+    },
+    "tetros": {
+      "id": "tetros",
+      "name": "TetrOS",
+      "fda": {
+        "path": "images/tetros.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/daniel-e/tetros"
+    },
+    "dino": {
+      "id": "dino",
+      "name": "dino",
+      "fda": {
+        "path": "images/bootdino.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/franeklubi/dino"
+    },
+    "bootrogue": {
+      "id": "bootrogue",
+      "name": "bootRogue",
+      "fda": {
+        "path": "images/bootrogue.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/nanochess/bootRogue"
+    },
+    "duskos": {
+      "id": "duskos",
+      "name": "Dusk OS",
+      "hda": {
+        "path": "images/duskos.img",
+        "size": 8388608,
+        "async": false
+      },
+      "homepage": "http://duskos.org/"
+    },
+    "windows2000": {
+      "id": "windows2000",
+      "name": "Windows 2000",
+      "memory": 512,
+      "hda": {
+        "path": "images/windows2k-v2/.img",
+        "size": 2147483648,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      },
+      "initial_state": "images/windows2k_state-v4.bin.zst"
+    },
+    "windows2000-boot": {
+      "id": "windows2000-boot",
+      "name": "Windows 2000",
+      "memory": 512,
+      "hda": {
+        "path": "images/windows2k-v2/.img",
+        "size": 2147483648,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windows-me": {
+      "id": "windows-me",
+      "name": "Windows ME",
+      "memory": 256,
+      "hda": {
+        "path": "images/windowsme-v3/.img",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      },
+      "initial_state": "images/windows-me_state-v3.bin.zst"
+    },
+    "windowsnt4": {
+      "id": "windowsnt4",
+      "name": "Windows NT 4.0",
+      "memory": 512,
+      "hda": {
+        "path": "images/winnt4_noacpi/.img",
+        "size": 523837440,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windowsnt35": {
+      "id": "windowsnt35",
+      "name": "Windows NT 3.51",
+      "memory": 256,
+      "hda": {
+        "path": "images/windowsnt351-v2/.img",
+        "size": 163577856,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windowsnt3": {
+      "id": "windowsnt3",
+      "name": "Windows NT 3.1",
+      "memory": 256,
+      "hda": {
+        "path": "images/winnt31/.img",
+        "size": 91226112,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windows98": {
+      "id": "windows98",
+      "name": "Windows 98",
+      "memory": 128,
+      "hda": {
+        "path": "images/windows98/.img",
+        "size": 314572800,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      },
+      "initial_state": "images/windows98_state-v2.bin.zst"
+    },
+    "windows98-boot": {
+      "id": "windows98-boot",
+      "name": "Windows 98",
+      "memory": 128,
+      "hda": {
+        "path": "images/windows98/.img",
+        "size": 314572800,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windows95": {
+      "id": "windows95",
+      "name": "Windows 95",
+      "memory": 64,
+      "hda": {
+        "path": "images/windows95-v3/.img",
+        "size": 471859200,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windows95-boot": {
+      "id": "windows95-boot",
+      "name": "Windows 95",
+      "memory": 64,
+      "hda": {
+        "path": "images/windows95-v3/.img",
+        "size": 471859200,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      }
+    },
+    "windows30-old": {
+      "id": "windows30-old",
+      "name": "Windows 3.0",
+      "memory": 64,
+      "cdrom": {
+        "path": "images/Win30.iso",
+        "size": 7774208,
+        "async": false
+      }
+    },
+    "windows30": {
+      "id": "windows30",
+      "name": "Windows 3.0",
+      "memory": 128,
+      "hda": {
+        "path": "images/windows30.img",
+        "size": 25165824,
+        "async": false
+      }
+    },
+    "windows31": {
+      "id": "windows31",
+      "name": "Windows 3.1",
+      "memory": 64,
+      "hda": {
+        "path": "images/win31.img",
+        "size": 34463744,
+        "async": false
+      }
+    },
+    "tilck": {
+      "id": "tilck",
+      "name": "Tilck",
+      "memory": 128,
+      "hda": {
+        "path": "images/tilck.img",
+        "size": 37748736,
+        "async": false
+      },
+      "homepage": "https://github.com/vvaltchev/tilck"
+    },
+    "littlekernel": {
+      "id": "littlekernel",
+      "name": "Little Kernel",
+      "multiboot": {
+        "path": "images/littlekernel-multiboot.img",
+        "size": 969580,
+        "async": false
+      },
+      "homepage": "https://github.com/littlekernel/lk"
+    },
+    "sanos": {
+      "id": "sanos",
+      "name": "Sanos",
+      "memory": 128,
+      "hda": {
+        "path": "images/sanos-flp.img",
+        "size": 1474560,
+        "async": false
+      },
+      "homepage": "http://www.jbox.dk/sanos/"
+    },
+    "386bsd": {
+      "id": "386bsd",
+      "name": "386BSD",
+      "memory": 64,
+      "hda": {
+        "path": "images/386bsd/.img",
+        "size": 536870912,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://en.wikipedia.org/wiki/386BSD"
+    },
+    "freebsd": {
+      "id": "freebsd",
+      "name": "FreeBSD",
+      "memory": 256,
+      "hda": {
+        "path": "images/freebsd/.img",
+        "size": 2147483648,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/freebsd_state-v2.bin.zst"
+    },
+    "freebsd-boot": {
+      "id": "freebsd-boot",
+      "name": "FreeBSD",
+      "memory": 256,
+      "hda": {
+        "path": "images/freebsd/.img",
+        "size": 2147483648,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "reactos": {
+      "id": "reactos",
+      "name": "ReactOS",
+      "memory": 512,
+      "acpi": true,
+      "network": "virtio",
+      "hda": {
+        "path": "images/reactos-v3/.img",
+        "size": 734003200,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/reactos_state-v3.bin.zst",
+      "homepage": "https://reactos.org/"
+    },
+    "reactos-boot": {
+      "id": "reactos-boot",
+      "name": "ReactOS",
+      "memory": 512,
+      "acpi": true,
+      "hda": {
+        "path": "images/reactos-v2/.img",
+        "size": 681574400,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://reactos.org/"
+    },
+    "skift": {
+      "id": "skift",
+      "name": "Skift",
+      "cdrom": {
+        "path": "images/skift-20200910.iso",
+        "size": 64452608,
+        "async": false
+      },
+      "homepage": "https://skiftos.org/"
+    },
+    "snowdrop": {
+      "id": "snowdrop",
+      "name": "Snowdrop",
+      "fda": {
+        "path": "images/snowdrop.img",
+        "size": 1474560
+      },
+      "homepage": "http://www.sebastianmihai.com/snowdrop/"
+    },
+    "openwrt": {
+      "id": "openwrt",
+      "name": "OpenWrt",
+      "hda": {
+        "path": "images/openwrt-18.06.1-x86-legacy-combined-squashfs.img",
+        "size": 19846474,
+        "async": false
+      }
+    },
+    "qnx": {
+      "id": "qnx",
+      "name": "QNX 4.05",
+      "fda": {
+        "path": "images/qnx-demo-network-4.05.img",
+        "size": 1474560
+      }
+    },
+    "9front": {
+      "id": "9front",
+      "name": "9front",
+      "memory": 128,
+      "acpi": true,
+      "hda": {
+        "path": "images/9front-10931.386/.iso",
+        "size": 489453568,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/9front_state-v3.bin.zst",
+      "homepage": "https://9front.org/"
+    },
+    "9front-boot": {
+      "id": "9front-boot",
+      "name": "9front",
+      "memory": 128,
+      "acpi": true,
+      "hda": {
+        "path": "images/9front-10931.386/.iso",
+        "size": 489453568,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://9front.org/"
+    },
+    "9legacy": {
+      "id": "9legacy",
+      "name": "9legacy",
+      "memory": 512,
+      "hda": {
+        "path": "images/9legacy.img",
+        "size": 16000000,
+        "async": false
+      },
+      "homepage": "http://www.9legacy.org/"
+    },
+    "mobius": {
+      "id": "mobius",
+      "name": "Mobius",
+      "fda": {
+        "path": "images/mobius-fd-release5.img",
+        "size": 1474560
+      }
+    },
+    "android": {
+      "id": "android",
+      "name": "Android",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/android-x86-1.6-r2/.iso",
+        "size": 54661120,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "android4": {
+      "id": "android4",
+      "name": "Android 4",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/android_x86_nonsse3_4.4r1_20140904/.iso",
+        "size": 247463936,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      }
+    },
+    "tinycore": {
+      "id": "tinycore",
+      "name": "Tinycore",
+      "memory": 256,
+      "hda": {
+        "path": "images/TinyCore-11.0.iso",
+        "size": 19922944,
+        "async": false
+      },
+      "homepage": "http://www.tinycorelinux.net/"
+    },
+    "slitaz": {
+      "id": "slitaz",
+      "name": "SliTaz",
+      "memory": 512,
+      "hda": {
+        "path": "images/slitaz-rolling-2024.iso",
+        "size": 56573952,
+        "async": false
+      },
+      "homepage": "https://slitaz.org/"
+    },
+    "freenos": {
+      "id": "freenos",
+      "name": "FreeNOS",
+      "memory": 256,
+      "acpi": true,
+      "cdrom": {
+        "path": "images/FreeNOS-1.0.3.iso",
+        "size": 11014144,
+        "async": false
+      },
+      "homepage": "http://www.freenos.org/"
+    },
+    "syllable": {
+      "id": "syllable",
+      "name": "Syllable",
+      "memory": 512,
+      "hda": {
+        "path": "images/syllable-destop-0.6.7/.img",
+        "size": 524288000,
+        "use_parts": true,
+        "fixed_chunk_size": 524288
+      },
+      "homepage": "http://syllable.metaproject.frl/"
+    },
+    "toaruos": {
+      "id": "toaruos",
+      "name": "ToaruOS",
+      "memory": 512,
+      "acpi": true,
+      "cdrom": {
+        "path": "images/toaruos-1.6.1-core.iso",
+        "size": 67567616,
+        "async": false
+      },
+      "homepage": "https://toaruos.org/"
+    },
+    "nopeos": {
+      "id": "nopeos",
+      "name": "Nope OS",
+      "cdrom": {
+        "path": "images/nopeos-0.1.iso",
+        "size": 532480,
+        "async": false
+      },
+      "homepage": "https://github.com/d99kris/nopeos"
+    },
+    "soso": {
+      "id": "soso",
+      "name": "Soso",
+      "cdrom": {
+        "path": "images/soso.iso",
+        "size": 22546432,
+        "async": false
+      },
+      "homepage": "https://github.com/ozkl/soso"
+    },
+    "pcmos": {
+      "id": "pcmos",
+      "name": "PC-MOS/386",
+      "fda": {
+        "path": "images/PCMOS386-9-user-patched.img",
+        "size": 1474560
+      },
+      "homepage": "https://github.com/roelandjansen/pcmos386v501"
+    },
+    "jx": {
+      "id": "jx",
+      "name": "JX",
+      "fda": {
+        "path": "images/jx-demo.img",
+        "size": 1474560
+      },
+      "homepage": "https://www4.cs.fau.de/Projects/JX/index.html"
+    },
+    "house": {
+      "id": "house",
+      "name": "House",
+      "fda": {
+        "path": "images/hOp-0.8.img",
+        "size": 1474560
+      },
+      "homepage": "https://programatica.cs.pdx.edu/House/"
+    },
+    "bleskos": {
+      "id": "bleskos",
+      "name": "BleskOS",
+      "cdrom": {
+        "path": "images/bleskos_2024u32.iso",
+        "size": 1835008,
+        "async": false
+      },
+      "homepage": "https://github.com/VendelinSlezak/BleskOS"
+    },
+    "boneos": {
+      "id": "boneos",
+      "name": "BoneOS",
+      "cdrom": {
+        "path": "images/BoneOS.iso",
+        "size": 11429888,
+        "async": false
+      },
+      "homepage": "https://amanuel.io/projects/BoneOS/"
+    },
+    "mikeos": {
+      "id": "mikeos",
+      "name": "MikeOS",
+      "cdrom": {
+        "path": "images/mikeos.iso",
+        "size": 3311616,
+        "async": false
+      },
+      "homepage": "https://mikeos.sourceforge.net/"
+    },
+    "bluejay": {
+      "id": "bluejay",
+      "name": "Blue Jay",
+      "fda": {
+        "path": "images/bj050.img",
+        "size": 1474560
+      },
+      "homepage": "https://archiveos.org/blue-jay/"
+    },
+    "t3xforth": {
+      "id": "t3xforth",
+      "name": "T3XFORTH",
+      "fda": {
+        "path": "images/t3xforth.img",
+        "size": 1474560
+      },
+      "homepage": "https://t3x.org/t3xforth/"
+    },
+    "nanoshell": {
+      "id": "nanoshell",
+      "name": "NanoShell",
+      "cdrom": {
+        "path": "images/nanoshell.iso",
+        "size": 6785024,
+        "async": false
+      },
+      "homepage": "https://github.com/iProgramMC/NanoShellOS"
+    },
+    "catk": {
+      "id": "catk",
+      "name": "CatK",
+      "cdrom": {
+        "path": "images/catkernel.iso",
+        "size": 11968512,
+        "async": false
+      },
+      "homepage": "https://catk.neocities.org/"
+    },
+    "mcp": {
+      "id": "mcp",
+      "name": "M/CP",
+      "fda": {
+        "path": "images/mcp2.img",
+        "size": 512
+      },
+      "homepage": "https://github.com/ybuzoku/MCP"
+    },
+    "ibm-exploring": {
+      "id": "ibm-exploring",
+      "name": "Exploring The IBM Personal Computer",
+      "fda": {
+        "path": "images/ibm-exploring.img",
+        "size": 368640
+      }
+    },
+    "leetos": {
+      "id": "leetos",
+      "name": "lEEt/OS",
+      "fda": {
+        "path": "images/leetos.img",
+        "size": 1474560
+      },
+      "homepage": "http://sininenankka.dy.fi/leetos/index.php"
+    },
+    "newos": {
+      "id": "newos",
+      "name": "NewOS",
+      "fda": {
+        "path": "images/newos-flp.img",
+        "size": 1474560,
+        "async": false
+      },
+      "homepage": "https://newos.org/"
+    },
+    "newos-notion": {
+      "id": "newos-notion",
+      "name": "NewOS Notion",
+      "memory": 128,
+      "hda": {
+        "path": "images/newos-notion.img",
+        "size": 4128768,
+        "async": false
+      },
+      "homepage": "http://notion.muelln-kommune.net/newos.html"
+    },
+    "aros-broadway": {
+      "id": "aros-broadway",
+      "name": "AROS Broadway",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/broadway10/.iso",
+        "size": 742051840,
+        "use_parts": true,
+        "fixed_chunk_size": 524288
+      },
+      "homepage": "https://web.archive.org/web/20231109224346/http://www.aros-broadway.de/"
+    },
+    "icaros": {
+      "id": "icaros",
+      "name": "Icaros Desktop",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/icaros-pc-i386-2.3/.iso",
+        "size": 726511616,
+        "use_parts": true,
+        "fixed_chunk_size": 524288
+      },
+      "homepage": "http://vmwaros.blogspot.com/"
+    },
+    "tinyaros": {
+      "id": "tinyaros",
+      "name": "Tiny Aros",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/tinyaros-pc-i386/.iso",
+        "size": 111175680,
+        "use_parts": true,
+        "fixed_chunk_size": 524288
+      },
+      "homepage": "https://www.tinyaros.it/"
+    },
+    "dancy": {
+      "id": "dancy",
+      "name": "Dancy",
+      "cdrom": {
+        "path": "images/dancy.iso",
+        "size": 10485760,
+        "async": false
+      },
+      "homepage": "https://github.com/Tiihala/Dancy"
+    },
+    "curios": {
+      "id": "curios",
+      "name": "CuriOS",
+      "hda": {
+        "path": "images/curios.img",
+        "size": 83886080,
+        "async": false
+      },
+      "homepage": "https://github.com/h5n1xp/CuriOS"
+    },
+    "os64": {
+      "id": "os64",
+      "name": "OS64",
+      "cdrom": {
+        "path": "images/os64boot.iso",
+        "size": 5580800,
+        "async": false
+      },
+      "homepage": "https://os64.blogspot.com/"
+    },
+    "ipxe": {
+      "id": "ipxe",
+      "name": "iPXE",
+      "cdrom": {
+        "path": "images/ipxe.iso",
+        "size": 4194304,
+        "async": false
+      },
+      "homepage": "https://ipxe.org/"
+    },
+    "netboot.xyz": {
+      "id": "netboot.xyz",
+      "name": "netboot.xyz",
+      "network": "virtio",
+      "cdrom": {
+        "path": "images/netboot.xyz.iso",
+        "size": 2398208,
+        "async": false
+      },
+      "homepage": "https://netboot.xyz/"
+    },
+    "squeaknos": {
+      "id": "squeaknos",
+      "name": "SqueakNOS",
+      "memory": 512,
+      "cdrom": {
+        "path": "images/SqueakNOS.iso",
+        "size": 61171712,
+        "async": false
+      },
+      "homepage": "https://squeaknos.blogspot.com/"
+    },
+    "chokanji4": {
+      "id": "chokanji4",
+      "name": "Chokanji 4",
+      "memory": 512,
+      "hda": {
+        "path": "images/chokanji4/.img.zst",
+        "size": 10737418240,
+        "use_parts": true,
+        "fixed_chunk_size": 262144
+      },
+      "homepage": "https://archive.org/details/brightv4000"
+    },
+    "archhurd": {
+      "id": "archhurd",
+      "name": "Arch Hurd",
+      "memory": 512,
+      "hda": {
+        "path": "images/archhurd-2018.09.28/.img.zst",
+        "size": 4294967296,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://archhurd.org/"
+    },
+    "prettyos": {
+      "id": "prettyos",
+      "name": "PrettyOS",
+      "fda": {
+        "path": "images/prettyos.img",
+        "size": 1474560,
+        "async": false
+      },
+      "homepage": "https://www.prettyos.de/Image.html"
+    },
+    "vanadium": {
+      "id": "vanadium",
+      "name": "Vanadium OS",
+      "cdrom": {
+        "path": "images/vanadiumos.iso",
+        "size": 8388608,
+        "async": false
+      },
+      "homepage": "https://www.durlej.net/software.html"
+    },
+    "xenus": {
+      "id": "xenus",
+      "name": "XENUS",
+      "hda": {
+        "path": "images/xenushdd.img",
+        "size": 52428800,
+        "async": false
+      },
+      "homepage": "https://www.durlej.net/xenus/"
+    },
+    "mojo": {
+      "id": "mojo",
+      "name": "Mojo OS",
+      "cdrom": {
+        "path": "images/mojo-0.2.2.iso",
+        "size": 4048896,
+        "async": false
+      },
+      "homepage": "https://archiveos.org/mojoos/"
+    },
+    "bsdos": {
+      "id": "bsdos",
+      "name": "BSD/OS",
+      "memory": 128,
+      "hda": {
+        "path": "images/bsdos43/.img.zst",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "initial_state": "images/bsdos43_state.bin",
+      "homepage": "https://en.wikipedia.org/wiki/BSD/OS"
+    },
+    "bsdos-boot": {
+      "id": "bsdos-boot",
+      "name": "BSD/OS",
+      "memory": 128,
+      "hda": {
+        "path": "images/bsdos43/.img.zst",
+        "size": 1073741824,
+        "use_parts": true,
+        "fixed_chunk_size": 1048576
+      },
+      "homepage": "https://en.wikipedia.org/wiki/BSD/OS"
+    },
+    "asuro": {
+      "id": "asuro",
+      "name": "Asuro",
+      "cdrom": {
+        "path": "images/asuro.iso",
+        "size": 5361664,
+        "async": false
+      },
+      "homepage": "https://asuro.xyz/"
+    }
+  }
+}
